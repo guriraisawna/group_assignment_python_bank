@@ -1,0 +1,26 @@
+Our project is Banking System. This program helps to manage customers, accounts, 
+and transactions. It shows OOP concepts like inheritance and association in Python.
+
+Urvish’s Work
+
+Urvish made the Person class, Customer class (inherits Person), 
+and the Account class. These classes store personal details and allow actions 
+like deposit and withdraw.
+
+Gurpreet’s Work
+
+Gurpreet made the Bank class and the Transaction class.
+ Bank keeps all customers and transactions. Transaction records each deposit or withdrawal. 
+ Gurpreet also made the functions for making and listing transactions.
+
+Teamwork
+
+We divided work clearly. Urvish focused on customer and account side. 
+Gurpreet focused on bank system and transactions. 
+Later we tested everything together in bank.py.
+
+Challenges
+
+At first, we had small issues with balance updates after withdrawal, 
+but we fixed it. We also learned how to connect classes across files.
+
